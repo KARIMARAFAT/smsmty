@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f3">
+    <meta name="description" content="حكاية عيد ميلاد سمسمتي 🤎">
+    <title>سمسمتي 🤎 | كلام ليكي من قلبي</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="lock-screen" id="lockScreen" aria-labelledby="lockTitle">
+      <section class="lock-card">
+        <div class="lock-emblem" aria-hidden="true">🔐</div>
+        <a class="wordmark lock-wordmark" href="#lockTitle">سمسمتي <span aria-hidden="true">🤎</span></a>
+        <p class="eyebrow">مفاجأة صغيرة ليكي</p>
+        <h1 id="lockTitle">قبل ما تفتحي الحكاية...</h1>
+        <p class="lock-message">كل سنة وإنتِ طيبة يا سمسمتي. وجودك بيخلّي الأيام أحلى، وضحكتك دايمًا أقرب حاجة لقلبي. يا رب سنتك الجديدة تبقى مليانة فرح وحاجات حلوة شبهك 🤎</p>
+        <p class="lock-hint">اكتبي باسورد عيد ميلادك علشان تفتحي المفاجأة</p>
+        <form class="lock-form" id="unlockForm" novalidate>
+          <label for="birthdayPasscode">باسورد عيد ميلادك</label>
+          <input
+            id="birthdayPasscode"
+            name="birthdayPasscode"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            maxlength="4"
+            placeholder="••••"
+            aria-describedby="lockFeedback"
+            required
+          >
+          <button class="button button-primary lock-submit" type="submit">
+            افتحي رسالتك <span aria-hidden="true">←</span>
+          </button>
+          <p class="lock-feedback" id="lockFeedback" role="status" aria-live="polite"></p>
+        </form>
+        <p class="lock-signoff">مع كل الحب <span aria-hidden="true">🤎</span></p>
+      </section>
+    </main>
+
+    <div class="birthday-experience" id="birthdayExperience" hidden>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="سمسمتي - إلى البداية">سمسمتي <span aria-hidden="true">🤎</span></a>
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="#story">الحكاية</a>
+        <a href="#letter">الجواب</a>
+        <a href="#celebrate">الاحتفال</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> يومك الحلو</p>
+          <h1 id="hero-title" tabindex="-1">سمسمتي <span aria-hidden="true">🤎</span></h1>
+          <p class="hero-title">كلام ليكي من قلبي</p>
+          <p class="hero-description">افتحي براحتك.. الجواب ده معمول مخصوص ليكي</p>
+          <a class="button button-primary hero-cta" href="#story" id="startStory">
+            ابدئي الحكاية <span aria-hidden="true">←</span>
+          </a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-orbit orbit-one"></span>
+          <span class="hero-orbit orbit-two"></span>
+          <span class="hero-heart">🤎</span>
+          <span class="hero-sparkle sparkle-one">✦</span>
+          <span class="hero-sparkle sparkle-two">✧</span>
+        </div>
+        <a class="scroll-cue" href="#story"><span aria-hidden="true">↓</span> كمّلي براحتك</a>
+      </section>
+
+      <section class="story-section section-shell" id="story" aria-labelledby="story-title">
+        <div class="section-heading">
+          <p class="eyebrow">حكاية صغيرة من صورنا</p>
+          <h2 id="story-title">لحظات بتتحكي لوحدها</h2>
+        </div>
+        <div class="memory-grid">
+          <figure class="memory-card memory-card-wide">
+            <div class="photo-frame photo-frame-baby">
+              <img src="assets/images/memory-01.jpg" alt="سمسمتي وهي طفلة صغيرة تبتسم" loading="lazy" decoding="async">
+            </div>
+            <figcaption><span class="memory-number">01</span><span>بداية الحكاية</span></figcaption>
+          </figure>
+          <figure class="memory-card couple-card">
+            <div class="couple-photos">
+              <div class="photo-frame photo-frame-portrait">
+                <img src="assets/images/memory-02.jpg" alt="سمسمتي بفستان وردي في صورة تذكارية" loading="lazy" decoding="async">
+              </div>
+              <div class="photo-frame photo-frame-portrait">
+                <img src="assets/images/memory-03.jpg" alt="صورة تذكارية ببدلة فاتحة" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <figcaption class="couple-caption">كل سنة وانتي منورة حياتي يا سمسمتي <span aria-label="قلب أحمر">❤️</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="letter-section section-shell" id="letter" aria-labelledby="letter-title">
+        <div class="letter-intro">
+          <p class="eyebrow">على مهلك</p>
+          <h2 id="letter-title">جواب مستنيكي</h2>
+          <p>افتحي الظرف لما تحبي.</p>
+        </div>
+        <div class="letter-interaction">
+          <button class="envelope-button" id="envelopeToggle" type="button" aria-expanded="false" aria-controls="letterPanel">
+            <span class="envelope" aria-hidden="true">
+              <span class="envelope-paper"></span>
+              <span class="envelope-flap"></span>
+              <span class="envelope-seal">🤎</span>
+            </span>
+            <span class="envelope-action" id="envelopeAction">افتحي الظرف</span>
+          </button>
+          <div class="letter-panel" id="letterPanel" hidden>
+            <span class="letter-heart" aria-hidden="true">🤎</span>
+            <p>افتحي براحتك.. الجواب ده معمول مخصوص ليكي</p>
+            <p class="letter-message">يا سمسمتي، وجودك في حياتي من أجمل النعم. كل يوم جنبك بيخلّي الدنيا أحنّ وأحلى، وبتمنالك سنة جديدة مليانة فرح وضحكة ما تغيبش. ربنا يخليكي دايمًا منوّرة أيامي 🤎</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="celebrate-section section-shell" id="celebrate" aria-labelledby="celebrate-title">
+        <div class="celebrate-card">
+          <p class="eyebrow">لحظة الاحتفال</p>
+          <h2 id="celebrate-title">جاهزة؟</h2>
+          <p class="celebrate-copy">ابدئي العدّ التنازلي وخلي الفرحة تكمل.</p>
+          <output class="countdown" id="countdown" aria-live="polite" aria-atomic="true"></output>
+          <button class="button button-primary" id="celebrateButton" type="button">ابدئي العدّ التنازلي</button>
+          <p class="celebration-message" id="celebrationMessage" aria-live="polite"></p>
+          <div class="cake" aria-hidden="true">
+            <span class="candle candle-one"><i></i></span>
+            <span class="candle candle-two"><i></i></span>
+            <span class="candle candle-three"><i></i></span>
+            <span class="cake-top"></span>
+            <span class="cake-middle"></span>
+            <span class="cake-bottom"></span>
+            <span class="cake-plate"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#home">سمسمتي <span aria-hidden="true">🤎</span></a>
+      <a class="back-to-top" href="#home">للأعلى ↑</a>
+    </footer>
+
+    <audio id="backgroundMusic" preload="none" loop>
+      <source src="assets/audio/sesamti.mp3" type="audio/mpeg">
+    </audio>
+    <aside class="music-widget" aria-label="مشغل الموسيقى">
+      <span class="music-heart" aria-hidden="true">🤎</span>
+      <span class="music-title">سمسمتي</span>
+      <span class="music-bars" id="musicBars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="تشغيل الأغنية" aria-pressed="false">
+        <span id="musicIcon" aria-hidden="true">▶</span>
+      </button>
+      <span class="visually-hidden" id="musicStatus" role="status" aria-live="polite">الأغنية متوقفة</span>
+    </aside>
+    </div>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  </body>
+</html>
